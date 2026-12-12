@@ -4,9 +4,9 @@
     "net10.0": {
       "Microsoft.Playwright": {
         "type": "Direct",
-        "requested": "[1.64.1, )",
-        "resolved": "1.64.1",
-        "contentHash": "DO8plHiCCUS/54XZxhsuzGtxI4RkyJ/5XOlVFoT0A0K1jNYdGhntry36ivkPjcCbv0uz6P/PmJ35gUgnAYGbiw==",
+        "requested": "[1.66.0, )",
+        "resolved": "1.66.0",
+        "contentHash": "XDuj4zJk3x5wzchcZdH1EYPUNUFALgQSnJTeyCU9Sp0JIqd+dtDh3/CI3zciRHeP+o209i1/M7SMqEjY1FvTnQ==",
         "dependencies": {
           "Microsoft.Bcl.AsyncInterfaces": "6.0.0",
           "System.ComponentModel.Annotations": "5.0.0"
@@ -151,7 +151,7 @@
         "type": "Project",
         "dependencies": {
           "Ahr.Assurance": "[0.1.0, )",
-          "Microsoft.Playwright": "[1.64.1, )"
+          "Microsoft.Playwright": "[1.66.0, )"
         }
       },
       "ahr.assurance.sample.core": {
