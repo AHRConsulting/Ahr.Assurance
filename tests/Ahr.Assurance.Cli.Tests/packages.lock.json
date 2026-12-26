@@ -136,7 +136,7 @@
         "type": "Project",
         "dependencies": {
           "Ahr.Assurance.Cli.Core": "[0.1.0, )",
-          "System.CommandLine": "[2.0.0, )"
+          "System.CommandLine": "[3.0.1, )"
         }
       },
       "ahr.assurance.cli.core": {
@@ -162,9 +162,9 @@
       },
       "System.CommandLine": {
         "type": "CentralTransitive",
-        "requested": "[2.0.0, )",
-        "resolved": "2.0.0",
-        "contentHash": "Bjklzc5NoxqAGFi7BcGlY2TWAdB06Bq3a5sfRr3ubMRU80Mf98eyq3Y2UgR6xRV0TLznZmfe5T7mUjOunRNcdA=="
+        "requested": "[3.0.1, )",
+        "resolved": "3.0.1",
+        "contentHash": "lkqtQZGPFAeKvizrKh+j8VXebU3eKAPLx/Va1mgWuljZ5960DzoaqSoX6rSLxANFAboA0J2Le0Y0We1gXh1Lyw=="
       },
       "xunit.v3.assert": {
         "type": "CentralTransitive",
